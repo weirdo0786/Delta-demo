@@ -1,2 +1,2 @@
 # Delta-demo
-This is the repo of mine where I do testing for my research based project
+This is the repo of mine where I do testing for my research based project.
